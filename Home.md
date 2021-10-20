@@ -7,5 +7,6 @@
 参见[这个链接](https://zhuanlan.zhihu.com/p/369344633)，一步步来就行。需要注意的点：
 - 如果没有科学上网就没法从GitHub下载clash，请私戳我获得安装包
 - 配置系统代理时，http和https的proxy都要设置成127.0.0.1:7890
+- 对于Ubuntu系统，应该把`crond.service`改成`cron.service`
 
 
