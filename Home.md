@@ -18,6 +18,7 @@
 - QQ
 - 微信
 - Vivado
+- Seafile
 - ...
 
 
