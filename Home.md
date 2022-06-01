@@ -1,5 +1,5 @@
 **本机环境**
-- 操作系统：Ubuntu 20.04.3LTS (Focal Fossa)，64位，系统语言为English (UK)。
+- 操作系统：Ubuntu 20.04.3LTS (Focal Fossa)，amd64(x86-64)，系统语言为English (UK)。
 - Gnome：3.36.8
 - Windowing System：X11
 
